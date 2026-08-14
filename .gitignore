@@ -1,0 +1,3 @@
+# Scan output — lists what is installed on a particular machine, including
+# private plugin and MCP names. Regenerate with `node scan.js`.
+skills.json
